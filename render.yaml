@@ -1,0 +1,6 @@
+build:
+  buildCommand: "poetry install"
+  pythonVersion: 3.13.4
+
+start:
+  command: "gunicorn app:app"  # Ajusta según tu archivo e instancia Flask
