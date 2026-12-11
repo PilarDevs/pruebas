@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>registro de animales | petalia</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+ <link rel="stylesheet" href="css/estilos.css">
+ <script defer src="bootstrap/bootstrap.bundle.min.js"></script>
+ <script defer src="js/registro.js"></script>
+</head>
+<body class="pagina-interna">
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="paw" viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="14" rx="6" ry="8"/><ellipse cx="38" cy="14" rx="6" ry="8"/><ellipse cx="50" cy="26" rx="6" ry="8"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3v6a5 5 0 0 0 10 0V3M6 3H4M16 3h2M11 14v3a5 5 0 0 0 10 0v-2"/><circle cx="21" cy="13" r="2"/></symbol>
+  <symbol id="i-syringe" viewBox="0 0 24 24"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a1 1 0 0 1-.7.3H5v-3a1 1 0 0 1 .3-.7L15.5 5.5 19 9zM9 11l4 4M5 19l-3 3"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 12h6M9 16h4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+ </svg>
+ <header class="cabecera scrolled"><nav class="navbar" aria-label="Principal">
+  <div class="container gap-2">
+   <a class="navbar-brand fw-bold" href="index.html">
+    <img src="img/logo.svg" width="36" height="36" alt=""> petalia
+   </a>
+   <div class="ms-auto d-flex flex-wrap gap-2">
+    <a class="enlace-nav align-self-center d-none d-sm-inline" href="index.html">inicio</a>
+    <a class="btn btn-marca" href="perfil.html"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>mi perfil</a>
+   </div>
+  </div>
+ </nav></header>
+
+ <main class="container py-4 py-md-5">
+  <a class="volver" href="perfil.html"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg> volver a mi perfil</a>
+
+  <div class="titulo-pagina mt-3 mb-4">
+   <h1>registro de animales</h1>
+   <p class="mb-0">aquí ves a todas las mascotas registradas y quién responde por cada una.</p>
+  </div>
+
+  <section class="panel">
+   <div class="barra-herramientas">
+    <div class="buscador">
+     <label for="buscar" class="visually-hidden">buscar por nombre o responsable</label>
+     <input id="buscar" class="form-control" type="search" placeholder="buscar por nombre o responsable">
+    </div>
+    <div>
+     <label for="filtro" class="visually-hidden">filtrar por especie</label>
+     <select id="filtro" class="form-select">
+      <option value="">todas las especies</option>
+      <option>gato</option><option>perro</option><option>otra</option>
+     </select>
+    </div>
+    <button type="button" class="btn btn-acento ms-md-auto" data-bs-toggle="modal" data-bs-target="#nuevo-animal">
+     <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>agregar animal
+    </button>
+   </div>
+
+   <p id="contador" class="contador" role="status" aria-live="polite"></p>
+
+   <div class="table-responsive">
+    <table class="table tabla-animales align-middle mb-0">
+     <caption class="visually-hidden">Registro de animales</caption>
+     <thead><tr>
+      <th scope="col">nombre</th>
+      <th scope="col">especie</th>
+      <th scope="col">responsable</th>
+      <th scope="col" class="text-end"><span class="visually-hidden">acciones</span></th>
+     </tr></thead>
+     <tbody id="lista"></tbody>
+    </table>
+   </div>
+
+   <div id="vacio" class="vacio" hidden>
+    <p class="mb-2">no hay animales que coincidan.</p>
+    <p class="mb-0">cambia la búsqueda o agrega uno nuevo con el botón de arriba.</p>
+   </div>
+  </section>
+ </main>
+
+ <footer class="pie py-4">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+   <span>petalia, clínica veterinaria</span>
+   <span>hecho con cariño en república dominicana</span>
+  </div>
+ </footer>
+
+ <div class="modal fade" id="nuevo-animal" tabindex="-1" aria-labelledby="nuevo-animal-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+   <form id="form-animal" novalidate>
+    <div class="modal-header">
+     <h2 class="modal-title fs-5" id="nuevo-animal-titulo">agregar animal</h2>
+     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+    </div>
+    <div class="modal-body">
+     <label for="animal" class="form-label">nombre</label>
+     <input id="animal" class="form-control" type="text" required maxlength="40" autocomplete="off">
+     <div class="invalid-feedback mb-2">escribe el nombre del animal.</div>
+
+     <label class="form-label mt-2" for="especie">especie</label>
+     <select id="especie" class="form-select" required>
+      <option value="">selecciona una especie</option>
+      <option>gato</option><option>perro</option><option>otra</option>
+     </select>
+     <div class="invalid-feedback mb-2">elige una especie.</div>
+
+     <label for="responsable" class="form-label mt-2">responsable</label>
+     <input id="responsable" class="form-control" type="text" required maxlength="60" autocomplete="name">
+     <div class="invalid-feedback">escribe el nombre de quien responde por el animal.</div>
+    </div>
+    <div class="modal-footer">
+     <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">cancelar</button>
+     <button type="submit" class="btn btn-marca">guardar</button>
+    </div>
+   </form>
+  </div></div>
+ </div>
+
+ <div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="aviso" class="toast aviso" role="status" aria-live="polite" aria-atomic="true">
+   <div class="d-flex"><div class="toast-body" id="aviso-texto"></div>
+   <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button></div>
+  </div>
+ </div>
+</body>
+</html>

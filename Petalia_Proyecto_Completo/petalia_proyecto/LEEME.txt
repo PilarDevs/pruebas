@@ -1,0 +1,6 @@
+PROYECTO PETALIA
+
+Abre index.html para iniciar el recorrido.
+El proyecto contiene cuatro páginas conectadas, estilos compartidos e imágenes SVG locales.
+Bootstrap 5.3.3 se carga actualmente desde CDN, por lo que se requiere internet para los componentes Bootstrap. Para cumplir el modo sin conexión de la guía, coloca los archivos oficiales de Bootstrap 5.3.3 en la carpeta bootstrap y cambia los enlaces indicados en bootstrap/LEEME.txt.
+Los formularios y tablas son una maqueta visual: Guardar y Cancelar cierran los modales; no guardan registros.

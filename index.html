@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>petalia | clínica veterinaria en santo domingo</title>
+ <meta name="description" content="Clínica veterinaria en Santo Domingo: consulta general, vacunación y peluquería para perros y gatos, con registro de animales en línea.">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+ <link rel="stylesheet" href="css/estilos.css">
+ <script defer src="bootstrap/bootstrap.bundle.min.js"></script>
+ <script defer src="js/efectos.js"></script>
+</head>
+<body>
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="paw" viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="14" rx="6" ry="8"/><ellipse cx="38" cy="14" rx="6" ry="8"/><ellipse cx="50" cy="26" rx="6" ry="8"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3v6a5 5 0 0 0 10 0V3M6 3H4M16 3h2M11 14v3a5 5 0 0 0 10 0v-2"/><circle cx="21" cy="13" r="2"/></symbol>
+  <symbol id="i-syringe" viewBox="0 0 24 24"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a1 1 0 0 1-.7.3H5v-3a1 1 0 0 1 .3-.7L15.5 5.5 19 9zM9 11l4 4M5 19l-3 3"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 12h6M9 16h4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+ </svg>
+ <header class="cabecera"><nav class="navbar navbar-expand-lg" aria-label="Principal">
+  <div class="container">
+   <a class="navbar-brand fw-bold" href="index.html">
+    <img src="img/logo.svg" width="36" height="36" alt=""> petalia
+   </a>
+   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+    <span class="navbar-toggler-icon"></span>
+   </button>
+   <div class="collapse navbar-collapse" id="menu">
+    <ul class="navbar-nav mx-lg-auto gap-lg-1">
+     <li class="nav-item"><a class="nav-link enlace-nav" href="#servicios">servicios</a></li>
+     <li class="nav-item"><a class="nav-link enlace-nav" href="registro.html">registro de animales</a></li>
+     <li class="nav-item"><a class="nav-link enlace-nav" href="#visita">tu visita</a></li>
+     <li class="nav-item"><a class="nav-link enlace-nav" href="#preguntas">preguntas</a></li>
+     <li class="nav-item"><a class="nav-link enlace-nav" href="#contacto">contacto</a></li>
+    </ul>
+    <div class="d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
+     <button class="btn btn-link enlace-nav" type="button" data-bs-toggle="modal" data-bs-target="#crear">registrarse</button>
+     <button class="btn btn-marca" type="button" data-bs-toggle="modal" data-bs-target="#acceso">
+      <svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>iniciar sesión
+     </button>
+    </div>
+   </div>
+  </div>
+ </nav></header>
+
+ <main>
+  <section class="hero">
+   <h1 class="visually-hidden">petalia, pequeñas huellas, grandes historias</h1>
+   <div class="hero-media">
+    <div class="hero-capa" data-speed="0.1"><img class="hero-img" src="img/fondo.webp" alt="petalia, pequeñas huellas, grandes historias"></div>
+    <div class="hero-velo" aria-hidden="true"></div>
+    <svg class="flota f1" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw"/></svg>
+    <svg class="flota f2" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw"/></svg>
+    <svg class="flota f3" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw"/></svg>
+   </div>
+   <div class="container">
+    <div class="hero-tarjeta">
+     <p class="ubicacion mb-2">clínica veterinaria en santo domingo</p>
+     <p class="lead mb-0">un espacio tranquilo para cada etapa de tu compañero, desde su primera vacuna hasta sus años de canas.</p>
+     <div class="d-flex flex-wrap gap-2 mt-4">
+      <a class="btn btn-acento" href="#servicios">ver servicios</a>
+      <a class="btn btn-contorno" href="registro.html"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg>registro de animales</a>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="servicios" class="seccion">
+   <div class="container">
+    <div class="encabezado revelar">
+     <h2>lo que hacemos por tu mascota</h2>
+     <p>tres cuidados esenciales, con tiempo para escucharte y para que tu mascota se sienta segura.</p>
+    </div>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+     <article class="col revelar"><div class="card tarjeta h-100">
+       <div class="foto"><img src="img/consulta.jpg" class="card-img-top" alt=""></div>
+       <div class="card-body"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-steth"/></svg></span>
+       <h3 class="h5">consulta general</h3>
+       <p>revisamos a tu mascota de pies a cabeza y te explicamos qué encontramos, sin prisas.</p></div>
+     </div></article>
+     <article class="col revelar"><div class="card tarjeta h-100">
+       <div class="foto"><img src="img/vacuna.jpg" class="card-img-top" alt=""></div>
+       <div class="card-body"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-syringe"/></svg></span>
+       <h3 class="h5">vacunación</h3>
+       <p>revisamos su esquema, aplicamos lo que falta y te avisamos cuándo toca el próximo refuerzo.</p></div>
+     </div></article>
+     <article class="col revelar"><div class="card tarjeta h-100">
+       <div class="foto"><img src="img/peluqueria.jpg" class="card-img-top" alt=""></div>
+       <div class="card-body"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-scissors"/></svg></span>
+       <h3 class="h5">peluquería</h3>
+       <p>baño tibio, corte y cepillado en un ambiente calmado, para que salga limpio y relajado.</p></div>
+     </div></article>
+    </div>
+   </div>
+  </section>
+
+  <section id="registro" class="seccion seccion-menta">
+   <div class="container">
+    <div class="row align-items-center g-5">
+     <div class="col-lg-5 revelar">
+      <h2 class="titulo-seccion">todas tus mascotas en un solo registro</h2>
+      <p class="mt-3">anota el nombre, la especie y quién responde por cada animal. después puedes buscarlo, filtrarlo por especie o quitarlo cuando ya no haga falta.</p>
+      <ul class="lista-iconos">
+       <li><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>agrega un animal en menos de un minuto</li>
+       <li><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg>busca por nombre o por responsable</li>
+       <li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>revisa quién responde por cada mascota</li>
+      </ul>
+      <a class="btn btn-marca mt-3" href="registro.html">abrir el registro<svg class="ico ico-fin" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+     </div>
+     <div class="col-lg-7 revelar">
+      <a class="vista-registro" href="registro.html" aria-label="Abrir el registro de animales">
+       <div class="vista-cabecera"><span>registro de animales</span><span class="vista-boton"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>agregar animal</span></div>
+       <table class="table mb-0" aria-hidden="true">
+        <thead><tr><th>nombre</th><th>especie</th><th>responsable</th></tr></thead>
+        <tbody>
+         <tr><td>luna</td><td><span class="etiqueta">gato</span></td><td>ana pérez</td></tr>
+         <tr><td>toby</td><td><span class="etiqueta">perro</span></td><td>luis díaz</td></tr>
+        </tbody>
+       </table>
+      </a>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="cuidado" class="banda-parallax">
+   <div class="container">
+    <blockquote class="revelar">
+     <p>cada mascota llega con su propio miedo. nuestro trabajo es que se vaya con ganas de volver.</p>
+     <footer>el equipo de petalia</footer>
+    </blockquote>
+   </div>
+  </section>
+
+  <section id="visita" class="seccion">
+   <div class="container">
+    <div class="encabezado revelar"><h2>así es tu visita</h2></div>
+    <ol class="pasos">
+     <li class="revelar"><h3 class="h5">te recibimos</h3><p>sin ruido ni filas largas. tu mascota puede olfatear el lugar antes de entrar al consultorio.</p></li>
+     <li class="revelar"><h3 class="h5">la revisamos con calma</h3><p>nos tomamos el tiempo que haga falta y te contamos cada paso mientras lo hacemos.</p></li>
+     <li class="revelar"><h3 class="h5">te llevas un plan claro</h3><p>sales con indicaciones por escrito y la fecha de su próximo control.</p></li>
+    </ol>
+   </div>
+  </section>
+
+  <section class="seccion seccion-menta">
+   <div class="container">
+    <div class="encabezado revelar"><h2>por qué elegir petalia</h2></div>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+     <div class="col revelar"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span><h3 class="h6 mt-3">trato cuidadoso</h3><p>manejamos a cada animal con paciencia, sin forzarlo.</p></div>
+     <div class="col revelar"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-clip"/></svg></span><h3 class="h6 mt-3">datos ordenados</h3><p>el registro en línea mantiene a tus mascotas y responsables a la mano.</p></div>
+     <div class="col revelar"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></span><h3 class="h6 mt-3">controles al día</h3><p>te recordamos cuándo toca la próxima vacuna o revisión.</p></div>
+     <div class="col revelar"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span><h3 class="h6 mt-3">explicaciones claras</h3><p>te decimos qué hacemos y por qué, en palabras sencillas.</p></div>
+    </div>
+   </div>
+  </section>
+
+  <section id="preguntas" class="seccion">
+   <div class="container">
+    <div class="row g-5">
+     <div class="col-lg-4 revelar">
+      <h2 class="titulo-seccion">preguntas frecuentes</h2>
+      <p class="mt-3">si no encuentras tu duda, escríbenos o llámanos.</p>
+     </div>
+     <div class="col-lg-8 revelar">
+      <div class="accordion" id="faq">
+       <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">¿cómo registro a mi mascota?</button></h3>
+        <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">entra a "registro de animales", pulsa "agregar animal" y completa el nombre, la especie y el responsable. el animal aparece al instante en la lista.</div></div></div>
+       <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">¿qué animales atienden?</button></h3>
+        <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">atendemos perros y gatos. si tu mascota es de otra especie, contáctanos antes de venir para confirmar que podemos recibirla.</div></div></div>
+       <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">¿cada cuánto debe vacunarse mi mascota?</button></h3>
+        <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">depende de su edad, especie y estilo de vida. en la consulta revisamos su esquema y te damos las fechas de los próximos refuerzos.</div></div></div>
+       <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">¿necesito una cuenta para pedir un servicio?</button></h3>
+        <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">la cuenta te permite entrar a tu perfil y al registro de animales. para consultas puntuales puedes escribirnos o llamarnos.</div></div></div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="contacto" class="seccion seccion-menta">
+   <div class="container">
+    <div class="encabezado revelar"><h2>visítanos</h2><p>estamos en santo domingo, listos para recibirte a ti y a tu mascota.</p></div>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+     <div class="col revelar"><div class="dato"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3 class="h6">dirección</h3><p class="mb-0">santo domingo, república dominicana</p></div></div></div>
+     <div class="col revelar"><div class="dato"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3 class="h6">horario</h3><p class="mb-0">lunes a sábado, 8:00 a. m. a 6:00 p. m.</p></div></div></div>
+     <div class="col revelar"><div class="dato"><span class="caja-icono"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3 class="h6">teléfono</h3><p class="mb-0"><a href="tel:+18090000000">809-000-0000</a></p></div></div></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="cierre">
+   <div class="container text-center revelar">
+    <h2>crea tu cuenta y guarda su historial</h2>
+    <p>vacunas, consultas y próximas citas en un solo lugar.</p>
+    <button class="btn btn-acento" type="button" data-bs-toggle="modal" data-bs-target="#crear">crear cuenta</button>
+   </div>
+  </section>
+ </main>
+
+ <footer class="pie">
+  <div class="container">
+   <div class="row g-4">
+    <div class="col-md-5"><a class="navbar-brand pie-marca" href="index.html"><img src="img/logo.svg" width="32" height="32" alt=""> petalia</a><p class="mt-2 mb-0">clínica veterinaria en santo domingo. pequeñas huellas, grandes historias.</p></div>
+    <div class="col-6 col-md-3"><h2 class="h6">explora</h2><ul class="list-unstyled mb-0"><li><a href="#servicios">servicios</a></li><li><a href="registro.html">registro de animales</a></li><li><a href="#visita">tu visita</a></li><li><a href="#preguntas">preguntas</a></li></ul></div>
+    <div class="col-6 col-md-4"><h2 class="h6">contacto</h2><ul class="list-unstyled mb-0"><li><a href="tel:+18090000000">809-000-0000</a></li><li>lunes a sábado, 8:00 a. m. a 6:00 p. m.</li><li><a href="perfil.html">mi perfil</a></li></ul></div>
+   </div>
+   <p class="pie-final mb-0">hecho con cariño en república dominicana</p>
+  </div>
+ </footer>
+
+ <div class="modal fade" id="crear" tabindex="-1" aria-labelledby="crear-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+   <div class="modal-header">
+    <h2 class="modal-title fs-5" id="crear-titulo">crear cuenta</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+   </div>
+   <div class="modal-body">
+    <label for="nombre" class="form-label">nombre</label>
+    <input id="nombre" class="form-control mb-2" type="text" autocomplete="name">
+    <label for="correo" class="form-label">correo electrónico</label>
+    <input id="correo" class="form-control mb-2" type="email" autocomplete="email">
+    <label for="clave" class="form-label">contraseña</label>
+    <input id="clave" class="form-control mb-2" type="password" autocomplete="new-password">
+   </div>
+   <div class="modal-footer">
+    <button type="button" class="btn btn-marca" data-bs-dismiss="modal">registrarse</button>
+   </div>
+  </div></div>
+ </div>
+
+ <div class="modal fade" id="acceso" tabindex="-1" aria-labelledby="acceso-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+   <div class="modal-header">
+    <h2 class="modal-title fs-5" id="acceso-titulo">iniciar sesión</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+   </div>
+   <div class="modal-body">
+    <label for="usuario" class="form-label">correo electrónico</label>
+    <input id="usuario" class="form-control mb-2" type="email" autocomplete="email">
+    <label for="pass" class="form-label">contraseña</label>
+    <input id="pass" class="form-control mb-2" type="password" autocomplete="current-password">
+   </div>
+   <div class="modal-footer">
+    <a class="btn btn-marca" href="perfil.html">entrar</a>
+   </div>
+  </div></div>
+ </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#e6eee7"/>
+<circle cx="660" cy="100" r="90" fill="#ffffff" opacity=".25"/>
+<circle cx="130" cy="430" r="120" fill="#ffffff" opacity=".2"/>
+<path d="M0 410Q200 330 400 410T800 390V520H0Z" fill="#496b58" opacity=".14"/>
+<g transform="translate(0 12)"><path d="M34 68V38l15 12 15-12v30c0 13-30 13-30 0z" fill="#e7c6a7"/><circle cx="50" cy="52" r="19" fill="#e7c6a7"/><path d="M34 39l-2-20 18 12 18-12-2 20" fill="#d9a7a0"/><circle cx="43" cy="51" r="2.5" fill="#394b40"/><circle cx="57" cy="51" r="2.5" fill="#394b40"/><path d="M47 59q3 3 6 0" fill="none" stroke="#394b40" stroke-width="2" stroke-linecap="round"/></g>
+<text x="400" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#394b40">Vacunación</text>
+<text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#52675a">Protección y prevención</text>
+</svg>

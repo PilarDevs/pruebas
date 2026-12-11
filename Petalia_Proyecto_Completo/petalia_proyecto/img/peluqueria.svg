@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#f1e5e2"/>
+<circle cx="660" cy="100" r="90" fill="#ffffff" opacity=".25"/>
+<circle cx="130" cy="430" r="120" fill="#ffffff" opacity=".2"/>
+<path d="M0 410Q200 330 400 410T800 390V520H0Z" fill="#496b58" opacity=".14"/>
+<g transform="translate(0 12)"><circle cx="50" cy="48" r="25" fill="#e7c6a7"/><path d="M30 39q20-25 40 0" fill="none" stroke="#496b58" stroke-width="7" stroke-linecap="round"/><circle cx="42" cy="49" r="2.5" fill="#394b40"/><circle cx="58" cy="49" r="2.5" fill="#394b40"/><path d="M46 58q4 4 8 0" fill="none" stroke="#394b40" stroke-width="2" stroke-linecap="round"/></g>
+<text x="400" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#394b40">Peluquería</text>
+<text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#52675a">Bienestar de nariz a cola</text>
+</svg>

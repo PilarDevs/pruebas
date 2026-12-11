@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#496b58">
+  <title>Portada | Petalia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<header>
+  <nav class="navbar border-bottom py-3" aria-label="Principal">
+    <div class="container gap-2">
+      <a class="navbar-brand fw-bold" href="index.html"><img src="img/logo.svg" width="40" height="40" alt="Logo de Petalia"> Petalia</a>
+      <div class="ms-auto d-flex flex-wrap gap-2 align-items-center">
+        <button class="btn btn-link" type="button" data-bs-toggle="modal" data-bs-target="#crear">Registrarse</button><button class="btn btn-marca" type="button" data-bs-toggle="modal" data-bs-target="#acceso"><span class="avatar" aria-hidden="true">&#128100;</span> Iniciar sesión</button>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="container py-4">
+<section class="hero row align-items-center g-0 overflow-hidden rounded-4 reveal">
+  <div class="col-md-6 p-4 p-lg-5">
+    <p class="text-uppercase fw-semibold small mb-2" style="letter-spacing:.14em;color:var(--acento)">Bienvenidos a Petalia</p>
+    <h1>Cuidamos a quien te acompaña</h1>
+    <p>Atención veterinaria cercana y responsable para cada etapa de la vida de tu mascota.</p>
+    <a class="btn btn-acento px-4 py-2" href="#servicios">Ver servicios</a>
+  </div>
+  <div class="col-md-6"><img class="portada" src="img/portada.svg" alt="Ilustración de una mascota en un entorno tranquilo"></div>
+</section>
+<section id="servicios" class="py-5 reveal">
+  <div class="text-center mb-4"><p class="text-uppercase small fw-semibold mb-1" style="color:var(--acento);letter-spacing:.12em">Lo que hacemos</p>
+  <h2 class="mb-2">Nuestros servicios</h2><p class="text-secondary">Cuidado integral con atención y cariño.</p></div>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <article class="col"><div class="card h-100"><img src="img/consulta.svg" class="card-img-top" alt="Ilustración de consulta veterinaria">
+      <div class="card-body"><h3 class="h5">Consulta general</h3><p class="mb-0">Evaluación del estado de salud y orientación para el cuidado de tu mascota.</p></div></div></article>
+    <article class="col"><div class="card h-100"><img src="img/vacuna.svg" class="card-img-top" alt="Ilustración de vacunación">
+      <div class="card-body"><h3 class="h5">Vacunación</h3><p class="mb-0">Revisión del esquema de vacunas y prevención de enfermedades.</p></div></div></article>
+    <article class="col"><div class="card h-100"><img src="img/peluqueria.svg" class="card-img-top" alt="Ilustración de peluquería">
+      <div class="card-body"><h3 class="h5">Peluquería</h3><p class="mb-0">Baño y cuidado del pelaje para mantener a tu compañero cómodo.</p></div></div></article>
+  </div>
+</section>
+<section class="rounded-4 p-4 p-md-5 text-center reveal" style="background:#f0e5e1">
+  <h2>Su bienestar es nuestra prioridad</h2><p class="mb-0">Pequeñas huellas, grandes historias.</p>
+</section>
+</main>
+<footer class="pie mt-auto py-3">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>Petalia · Clínica veterinaria</span>
+    <span>Pequeñas huellas, grandes historias.</span>
+  </div>
+</footer>
+<div class="modal fade" id="crear" tabindex="-1" aria-labelledby="crear-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="crear-titulo">Crear cuenta</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body">
+      <label for="nombre" class="form-label">Nombre</label><input id="nombre" class="form-control mb-2" type="text">
+      <label for="correo" class="form-label">Correo electrónico</label><input id="correo" class="form-control mb-2" type="email">
+      <label for="clave" class="form-label">Contraseña</label><input id="clave" class="form-control mb-2" type="password">
+    </div>
+    <div class="modal-footer"><button type="button" class="btn btn-marca" data-bs-dismiss="modal">Registrarse</button></div>
+  </div></div>
+</div>
+<div class="modal fade" id="acceso" tabindex="-1" aria-labelledby="acceso-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="acceso-titulo">Iniciar sesión</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body">
+      <label for="usuario" class="form-label">Correo electrónico</label><input id="usuario" class="form-control mb-2" type="email">
+      <label for="pass" class="form-label">Contraseña</label><input id="pass" class="form-control mb-2" type="password">
+    </div>
+    <div class="modal-footer"><a class="btn btn-marca" href="perfil.html">Entrar</a></div>
+  </div></div>
+</div>
+</body>
+</html>

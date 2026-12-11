@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#efe4d8"/>
+<circle cx="660" cy="100" r="90" fill="#ffffff" opacity=".25"/>
+<circle cx="130" cy="430" r="120" fill="#ffffff" opacity=".2"/>
+<path d="M0 410Q200 330 400 410T800 390V520H0Z" fill="#496b58" opacity=".14"/>
+<g transform="translate(0 12)"><circle cx="50" cy="49" r="20" fill="#c98f68"/><ellipse cx="32" cy="36" rx="10" ry="17" transform="rotate(-25 32 36)" fill="#9c684c"/><ellipse cx="68" cy="36" rx="10" ry="17" transform="rotate(25 68 36)" fill="#9c684c"/><circle cx="43" cy="48" r="2.5" fill="#394b40"/><circle cx="57" cy="48" r="2.5" fill="#394b40"/><ellipse cx="50" cy="57" rx="5" ry="3.5" fill="#394b40"/><path d="M50 60q-4 6-9 2m9-2q4 6 9 2" fill="none" stroke="#394b40" stroke-width="1.8" stroke-linecap="round"/></g>
+<text x="400" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#394b40">Consulta general</text>
+<text x="400" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#52675a">Atención para cada etapa</text>
+</svg>

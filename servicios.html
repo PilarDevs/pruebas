@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>registro de servicios | petalia</title>
+ <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+ <link rel="stylesheet" href="css/estilos.css">
+ <script defer src="bootstrap/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+ <header><nav class="navbar border-bottom" aria-label="Principal">
+  <div class="container gap-2">
+   <a class="navbar-brand fw-bold" href="index.html">
+    <img src="img/logo.svg" width="36" height="36" alt=""> petalia
+   </a>
+   <div class="ms-auto d-flex flex-wrap gap-2">
+    <a class="btn btn-marca" href="perfil.html">mi perfil</a>
+   </div>
+  </div>
+ </nav></header>
+ <main class="container py-4">
+  <a href="perfil.html">&#8592; volver a mi perfil</a>
+  <section class="card mt-3">
+   <div class="card-header d-flex align-items-center flex-wrap gap-2">
+    <h1 class="h4 mb-0">registro de servicios</h1>
+    <button type="button" class="btn btn-marca ms-auto" data-bs-toggle="modal" data-bs-target="#nuevo-servicio">
+      <span aria-hidden="true">+</span> agregar servicio
+    </button>
+   </div>
+   <div class="card-body table-responsive">
+    <table class="table table-striped mb-0">
+     <caption class="visually-hidden">Registro de servicios</caption>
+     <thead><tr>
+      <th scope="col">servicio</th>
+      <th scope="col">duración</th>
+      <th scope="col">precio</th>
+     </tr></thead>
+     <tbody>
+      <tr><td>consulta general</td><td>30 min</td><td>RD$ 1,000</td></tr>
+      <tr><td>vacunación</td><td>20 min</td><td>RD$ 800</td></tr>
+     </tbody>
+    </table>
+   </div>
+  </section>
+ </main>
+ <footer class="pie mt-auto py-3">
+  <div class="container">petalia · clínica veterinaria · hecho con cariño en rd</div>
+ </footer>
+
+ <div class="modal fade" id="nuevo-servicio" tabindex="-1" aria-labelledby="nuevo-servicio-titulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+   <div class="modal-header">
+    <h2 class="modal-title fs-5" id="nuevo-servicio-titulo">agregar servicio</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+   </div>
+   <div class="modal-body">
+    <label for="servicio" class="form-label">servicio</label>
+    <input id="servicio" class="form-control mb-2" type="text">
+    <label for="minutos" class="form-label">duración (min)</label>
+    <input id="minutos" class="form-control mb-2" type="number">
+    <label for="precio" class="form-label">precio (RD$)</label>
+    <input id="precio" class="form-control mb-2" type="number">
+   </div>
+   <div class="modal-footer">
+    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">cancelar</button>
+    <button type="button" class="btn btn-marca" data-bs-dismiss="modal">guardar</button>
+   </div>
+  </div></div>
+ </div>
+</body>
+</html>

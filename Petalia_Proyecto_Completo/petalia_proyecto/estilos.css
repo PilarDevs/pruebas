@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root {
+  --marca: #496b58;
+  --marca-oscura: #304b3c;
+  --acento: #bd817b;
+  --suave: #e9eee5;
+  --crema: #faf8f2;
+  --texto: #344239;
+}
+* { box-sizing: border-box; }
+body { min-height: 100vh; display: flex; flex-direction: column; background: var(--crema); color: var(--texto); font-family: "DM Sans", sans-serif; }
+h1,h2,h3,.navbar-brand { font-family: "Playfair Display", Georgia, serif; }
+.navbar { background: rgba(250,248,242,.96); }
+.navbar-brand { color: var(--marca-oscura); font-size: 1.35rem; display:flex; align-items:center; gap:.65rem; }
+.navbar-brand img { border-radius: .7rem; }
+.navbar-brand:hover { color: var(--marca); }
+.btn-marca,.btn-acento { --bs-btn-color: white; --bs-btn-hover-color: white; --bs-btn-active-color:white; border:0; transition: transform .2s, background-color .2s; }
+.btn-marca { --bs-btn-bg: var(--marca); --bs-btn-hover-bg: var(--marca-oscura); --bs-btn-active-bg: var(--marca-oscura); }
+.btn-acento { --bs-btn-bg: var(--acento); --bs-btn-hover-bg: #a86c67; --bs-btn-active-bg: #a86c67; }
+.btn-marca:hover,.btn-acento:hover { transform: translateY(-2px); }
+.btn-link { color: var(--marca); text-decoration: none; }
+.btn-link:hover { color: var(--marca-oscura); }
+.hero { background: var(--suave); min-height: 350px; }
+.hero h1 { color: var(--marca-oscura); font-size: clamp(2.2rem, 4vw, 3.6rem); }
+.hero p { color: #617166; font-size: 1.1rem; max-width: 34rem; }
+.portada,.card-img-top { width:100%; object-fit:cover; }
+.portada { height: clamp(260px, 35vw, 430px); }
+.card { border: 1px solid #e9e5dc; border-radius: 1rem; overflow:hidden; box-shadow: 0 8px 24px rgba(47,65,52,.05); }
+.card-img-top { height: 185px; }
+.card-body { padding: 1.25rem; }
+.card h3 { color: var(--marca-oscura); }
+.pie { background: var(--marca-oscura); color:white; margin-top:auto; }
+.avatar { display:inline-grid; place-items:center; background:white; color:var(--marca); width:1.6rem; height:1.6rem; border-radius:50%; margin-right:.3rem; }
+.page-heading { background: var(--suave); border-radius: 1rem; padding: 2rem; }
+.table { --bs-table-striped-bg: #f2f4ed; }
+.table thead th { color: var(--marca-oscura); background: #e9eee5; }
+.modal-content { border:0; border-radius:1rem; overflow:hidden; }
+.modal-header { background:var(--suave); }
+.form-control:focus,.form-select:focus { border-color:var(--marca); box-shadow:0 0 0 .2rem rgba(73,107,88,.15); }
+.reveal { animation: rise .65s ease both; }
+@keyframes rise { from {opacity:0; transform:translateY(18px)} to {opacity:1; transform:translateY(0)} }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; } }
